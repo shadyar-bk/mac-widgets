@@ -140,8 +140,19 @@ To use your own identifier or signing certificate, copy `Local.mk.example` to `L
 
 To add a widget, give it a folder under `Widgets/` and list it in `Widgets/Widgets.swift`. The build finds Swift files automatically.
 
+## Credits
+
+| What | Created and owned by |
+|---|---|
+| Reset data and API | [The Reset Index](https://theresetcompany.ai), made by [Developing Adventures](https://developingadventures.com) |
+| OpenAI logo, shown for Codex | [OpenAI](https://openai.com) |
+| Claude logo | [Anthropic](https://www.anthropic.com) |
+| Gemini logo | [Google](https://gemini.google.com) |
+
+The [logos](Widgets/Reset/Trademarks) are trademarks of their owners and are used only to identify the products. This is an independent project. None of these companies made, sponsored or endorsed it.
+
 ## License
 
 The code is available under the [MIT License](LICENSE). You can use, change and share it, including commercially, as long as you keep the copyright and license notice. It comes without a warranty.
 
-The license doesn't cover the OpenAI, Claude and Gemini logos in [`Widgets/Reset/Trademarks`](Widgets/Reset/Trademarks). They are trademarks of their respective owners, used only to identify the products. This project isn't affiliated with or endorsed by those companies. The reset data comes from The Reset Index and isn't covered either.
+The license covers only this project's code. The logos and reset data belong to the owners listed under [Credits](#credits), and their own terms apply.
