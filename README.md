@@ -140,6 +140,8 @@ To use your own identifier or signing certificate, copy `Local.mk.example` to `L
 
 To add a widget, give it a folder under `Widgets/` and list it in `Widgets/Widgets.swift`. The build finds Swift files automatically.
 
-## Trademarks
+## License
 
-The OpenAI, Claude and Gemini marks in [`Widgets/Reset/Trademarks`](Widgets/Reset/Trademarks) belong to their respective owners. They identify the products and don't imply endorsement.
+The code is available under the [MIT License](LICENSE). You can use, change and share it, including commercially, as long as you keep the copyright and license notice. It comes without a warranty.
+
+The license doesn't cover the OpenAI, Claude and Gemini logos in [`Widgets/Reset/Trademarks`](Widgets/Reset/Trademarks). They are trademarks of their respective owners, used only to identify the products. This project isn't affiliated with or endorsed by those companies. The reset data comes from The Reset Index and isn't covered either.
