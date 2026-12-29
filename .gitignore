@@ -1,0 +1,11 @@
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+Local.mk
+.env*
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile

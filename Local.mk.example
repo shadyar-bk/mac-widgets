@@ -1,0 +1,4 @@
+# Copy to Local.mk for private overrides. Keep the prefix stable after installation.
+PREFIX = org.example
+# Optional certificate for your team. Local signing (-) is the default.
+# IDENTITY = Apple Development

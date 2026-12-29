@@ -1,0 +1,40 @@
+{
+  "received": "2026-12-28T22:10:00Z",
+  "feed": {
+    "version": 1,
+    "check_again_after": 300,
+    "codex": {
+      "status": "none",
+      "next": null,
+      "last": {
+        "at": "2026-12-28T03:04:00Z",
+        "day": "2026-12-28",
+        "type": "automatic"
+      },
+      "estimate": null,
+      "claim": null
+    },
+    "claude": {
+      "status": "none",
+      "next": null,
+      "last": {
+        "at": null,
+        "day": "2026-12-21",
+        "type": "banked"
+      },
+      "estimate": null,
+      "claim": null
+    },
+    "antigravity": {
+      "status": "none",
+      "next": null,
+      "last": {
+        "at": "2026-12-28T00:11:00Z",
+        "day": "2026-12-28",
+        "type": "automatic"
+      },
+      "estimate": null,
+      "claim": null
+    }
+  }
+}
